@@ -27,7 +27,7 @@ We've been talking a lot about families over the last couple of months. There ar
 
 But of all the families there is one in particular that I want to talk about: **GOD'S FAMILY**!
 
-God has a great big family and anyone can be a part of it.
+Did you know that God has a great big family and anyone can be a part of it?
 
 ### 1. Jesus Speaks About His Family
 
@@ -45,6 +45,16 @@ Jesus said that those who do the will of God are His family! Did you know that w
 > For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God: And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together.
 
 Being Jesus brother and being in the family of God means so much more that just being related to Him. Adoption means God welcomes us as His own children. We can call Him Father. An heir is someone who has a share in what belongs to the family.
+
+<image: a boy about 6 years old, walking down a scary alley way in the rainy dark. He is wet, scared and cold. A well dressed couple look away and avoid him as they walk by.>
+
+Imagine a little boy, whose parents died when he was very young. He had no family to take him in, so he wandered the streets with no home and no family to love and take care of him. The people who see him avoid him and look away. They feel sorry for him but don't want to be bothered to help him, so they ignore him.
+
+<image: the same boy walking through the door of a lavish home with brothers and sisters of varying ages running towards him with great big smiles and excitement to give him a hug. Wealthy, but not outlandish, parents stand behind him as they just walked him through the door>
+
+But then, one day some rich and powerful family adopt him and bring him home to live in a warm home with brothers and sisters and laugher and food and love. They bring him in and love him as their own. They clothe and feed him, take him to school and to church. He gets a room with brothers. He gets toys. He gets a family that loves him and wants to be with him.
+
+That is what happens when we choose Christ. We go from living in dirty filthy sin, to being a son of God and brother of Christ!
 
 ### 2. We Become God's Children Through Faith in Jesus
 
@@ -105,10 +115,14 @@ Boys and girls, these are all lies that Satan will tell you to keep you away fro
 
 But here's the good news: we don't have to stay in Satan's family. We can switch to God's family. God is calling us. He wants us to be His!
 
+<image: a girl holding the devil's hand walking down a scary road, Jesus walking nearby by holding out his hand to the girl inviting her to walk with him. She looks to him ready to accept>
+
 > **2 Peter 3:9**
 > The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
 God loves you so much that He died for you! He wants you. He wants to bless you. He wants to lead you to a wonderful life. But you must choose to turn away from your sin, accept Christ, and follow Him. When you do that, then you become a part of the family of God.
+
+<image: the girl next to Christ as He points with a commanding face for the devil to leave. The devil flees as the girl holds on to Christ>
 
 > **Galatians 4:4-7**
 > But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, To redeem them that were under the law, that we might receive the adoption of sons. And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father. Wherefore thou art no more a servant, but a son; and if a son, then an heir of God through Christ.
