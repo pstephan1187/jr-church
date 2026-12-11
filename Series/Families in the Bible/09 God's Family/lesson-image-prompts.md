@@ -100,3 +100,70 @@ Lesson section: Closing salvation invitation. Give children a concrete image for
 Scene: A quiet, hopeful early-dawn garden outside first-century Jerusalem, empty rock-hewn tomb with a single large rolling stone clearly moved fully aside in the foreground. Frame the entrance in a medium-wide low perspective so it is immediately obvious at classroom scale that the stone has been moved and the tomb lies empty. Show a small amount of white linen resting naturally on the empty stone burial bench just inside, with a smaller separate folded cloth on its own ledge nearby if clearly visible. Use natural rosy blue-and-gold first light, olive leaves and small local wildflowers at the natural rock edge. No bodies, characters, crosses, halos, supernatural light, letters, signs, logo or decorated gates. A peaceful scene in the same deep, dimensional painted style.
 Priority correction: Favour the crisp dimensional children's painted look of the series even though there are no characters in this shot. Emphasize tactile stone textures, clear door and displaced stone silhouettes, fresh saturated dawn color, no photorealism. The natural light outside is visibly unrelated to any glow from within the tomb.
 ```
+
+## Current Outline Image Tags
+
+Built-in imagegen created four new teaching illustrations. See the [image plan](lesson-image-plan.md) for their placement.
+
+### Image 7 — The boy in the rain
+
+- **Imagegen output:** `exec-fa3dafc8-b34b-4d89-b97b-6a6081d314cc.png`.
+
+```text
+New full-bleed 1672 × 941 widescreen Junior Church illustration for God's Family, matching the Families in the Bible series. Rich dimensional, vividly painted children's storybook art, rounded simplified faces with clear slightly enlarged expressive eyes, deliberately stylized anatomy, crisp silhouettes, tactile woven fabric and weathered stone. Use deep navy in shadows and warm amber where light falls. Classroom-friendly emotional storytelling, no photorealism. No lettering, border, or logo. User's scene: <image: a boy about 6 years old, walking down a scary alley way in the rainy dark. He is wet, scared and cold. A well dressed couple look away and avoid him as they walk by.>
+Scene direction: In a contemporary but timeless stone-and-brick city alley after dark, a six-year-old boy walks toward us, looking cold, wet, and frightened, shoulders raised slightly, his arms wrapped around his worn olive-green hoodless jacket, faded pale blue crew-neck shirt, dark umber pants, and brown shoes. He has a round heart-shaped face, medium warm tan skin, large dark-brown eyes, short dark-brown wavy hair, a single loose wave at his forehead, and a slim build. View from child's eye level, with the alley opening and his route visibly safe. Wet cobbles, rain, storefront lamp reflection, and deep blue shadows give an uneasy atmosphere suited to children. A well-dressed couple walking past just off to the side deliberately avert their eyes away from the boy: a tall square-faced dark-haired man in navy coat and a middle-aged oval-faced woman in cream trench coat, brown hair in a tidy bun. Their expressions are reserved and the boy remains the clear focus. No injury, threats, or horror. A scene imagined in the lesson.
+```
+
+### Image 8 — The same boy joins a family
+
+- **Imagegen output:** `exec-667dcfa1-ae31-4213-b1e1-341895cab8bf.png`.
+- **References:** `image-7.png`.
+
+```text
+New full-bleed 1672 × 941 widescreen Junior Church illustration for God's Family, matching the Families in the Bible series. Rich dimensional, vividly painted children's storybook art, rounded simplified faces with clear slightly enlarged expressive eyes, deliberately stylized anatomy, crisp silhouettes, tactile woven fabric and weathered stone. Use deep navy in shadows and warm amber where light falls. Classroom-friendly emotional storytelling, no photorealism. No lettering, border, or logo. User's scene: <image: the same boy walking through the door of a lavish home with brothers and sisters of varying ages running towards him with great big smiles and excitement to give him a hug. Wealthy, but not outlandish, parents stand behind him as they just walked him through the door>
+Scene direction: Re-stage the exact six-year-old boy from reference 1, same warm tan skin, round heart-shaped face, short dark wavy hair, deep brown eyes and worn olive-green hoodless jacket over pale blue shirt, now visibly hopeful. He has just walked inside the open front door of an elegant but welcoming contemporary family home with his adoptive parents directly behind him in the doorway. The father is a broad gently bearded man with short dark hair, dark burgundy knit vest and white shirt, and the mother has a warm brown complexion, softly rounded-square face, dark curly pinned-up hair and moss-green dress. From inside the house the boy's new brothers and sisters, a preschool girl in golden sweater, an eight-year-old boy in blue, and a tall teenage girl in rust, RUN TOWARD HIM with big happy smiles and open arms, a step away from the first hug. Child-level medium-wide view with the boy at center turning toward the siblings. Show the door visibly open, parents behind him, siblings coming from inside. Warm amber glow, handsome wood staircase, lamps and rich but restrained woven rugs. Emphasize real excitement and the warmth of being wanted. Avoid lavish branding, excessive display of wealth, or a matching face for any unrelated adult. This is a teaching illustration.
+```
+
+### Image 9 — Jesus reaches out to a girl
+
+- **Imagegen output:** `exec-efcfd2fd-ebdd-4791-8ff9-e40c89b6daf2.png`.
+- **References:** `cover-graphic.png`.
+
+```text
+New full-bleed 1672 × 941 widescreen Junior Church illustration for God's Family, matching the Families in the Bible series. Rich dimensional, vividly painted children's storybook art, rounded simplified faces with clear slightly enlarged expressive eyes, deliberately stylized anatomy, crisp silhouettes, tactile woven fabric and weathered stone. Use deep navy in shadows and warm amber where light falls. Classroom-friendly emotional storytelling, no photorealism. No lettering, border, or logo. User's scene: <image: a girl holding the devil's hand walking down a scary road, Jesus walking nearby by holding out his hand to the girl inviting her to walk with him. She looks to him ready to accept>
+Scene direction: In a new storybook scene with only three figures, present a clear imagined visual metaphor. A seven-year-old girl with warm medium brown skin, wide brown eyes, round face, dark chestnut curly hair in two low braids with muted mustard ribbons, knee-length teal coat over a cream dress, and plain brown boots walks on a shadowy winding stone road. The devil is a slender symbolic adult male in muted charcoal and burgundy cloak and dark trousers, angular face, ash-brown skin, neatly cropped dark hair and two small understated curved horns, no tail needed. He walks on viewer LEFT and she holds his hand with her leftward hand in a readable natural grip. On viewer RIGHT Jesus walks alongside, open palm of one hand extended toward the girl's free hand at her height; leave a small air gap before they touch. Use cover reference 1 for Jesus' recognizable warm olive face, distinctly short dark wavy hair, neat dark beard, cream robe and deep brick-red shawl. Girl turns her head and gaze directly toward Jesus with cautiously hopeful expression. His expression is welcoming. Blue shaded road, soft fog and trees to the left, warm natural light to the right, figures well lit and not menacing. Distinct, separated hands with natural anatomy. No trauma, restraints, battle or horror; no writing or cover elements.
+```
+
+### Image 10 — The devil flees as the girl holds on to Christ
+
+- **Imagegen output:** `exec-b25ce00c-5b2a-4fa3-b72a-12acde2c4062.png`.
+- **References:** `cover-graphic.png`, `image-9.png`.
+
+```text
+New full-bleed 1672 × 941 widescreen Junior Church illustration for God's Family, matching the Families in the Bible series. Rich dimensional, vividly painted children's storybook art, rounded simplified faces with clear slightly enlarged expressive eyes, deliberately stylized anatomy, crisp silhouettes, tactile woven fabric and weathered stone. Use deep navy in shadows and warm amber where light falls. Classroom-friendly emotional storytelling, no photorealism. No lettering, border, or logo. User's scene: <image: the girl next to Christ as He points with a commanding face for the devil to leave. The devil flees as the girl holds on to Christ>
+Scene direction: The immediate next symbolic scene on the SAME woodland road. Reference 1 supplies Jesus' approved face, short wavy hair and red/cream clothing. Reference 2 supplies the exact same girl and devil from the preceding illustration, their faces and clothing and the setting. The same girl is now right beside Jesus, holding securely onto the lower part of His robe sleeve with both hands, calm and relieved. Girl still in teal coat and mustard ribbons with two braids. Standing between the child and the devil, Jesus looks directly at the devil with a firm, commanding expression; His free arm extends and points down the road to the far left, hand anatomically sound and visually separate from the girl. The devil in the same dark cloak turns away and visibly flees on foot toward the left background, one leg raised midstride, cloak trailing, glancing briefly back over his shoulder. Jesus does not chase him. Keep all three readable and clearly separate. Open light warms Christ and the child, with the same shaded bend in the background. An imagined illustration with no physical fight, violence, threat to the child, or miraculous effects.
+```
+
+## Image 9 — The Devil Pulls Back
+
+Built-in imagegen changed the devil's expression and pose. The [previous version](previous-images/before-image-9-pull/image-9.png) is backed up.
+
+```text
+Local motion and expression edit to this exact Junior Church storybook slide. Keep Jesus at the right with the same short hair, kind face and open hand reaching for the girl. The girl keeps her exact face, teal coat and mustard ribbons. She continues to look hopefully at Jesus and reaches her free hand toward Him, with a visible small gap between their fingertips. Change the devil at the left from smiling to visibly startled AND angry at seeing her reach for Jesus: sharply knitted eyebrows with widened eyes directed toward Jesus, tightened mouth partly open in an upset exclamation, no smile. Preserve his face shape, horns, hair, burgundy cloak and charcoal clothes. Make his attempted pull toward SCREEN LEFT unmistakable: he turns and leans back to his left with one foot planted, draws their joined hands closer toward his own left-side silhouette and hip rather than strolling forward, and bends his elbow. The girl's arm on the devil's side is pulled straight left at a slight downward angle, with her shoulder drawn left while her face and free hand still turn toward Jesus. Their hands connect in a clear, normal hand-to-hand grasp with anatomically sound fingers. Her feet stay safely on the road. Express tension through the lean and linked arms, without injury, terror, weapons, struggling on the ground, or horror. Keep exactly these three figures, the dark and sunlit sides of the road, the framing, illustrated paint style and lighting. Full 1672 × 941 scene, no lettering.
+```
+
+## Images 9 and 10 — Horn Removal
+
+Built-in imagegen removed the horns from both road scenes. The previous versions are saved in [before-horn-removal](previous-images/before-horn-removal/).
+
+### Image 9
+
+```text
+Tiny localized image edit to the supplied 1672 × 941 storybook illustration. Remove both small pointed horns from the head of the angry man at left who is pulling the girl's hand. Completely erase the horns from tips to roots. Continue his existing dark waves naturally over the two former bases and continue the matching blue forest background behind where the tips had been. Keep his natural rounded hair silhouette and the same hairline. No horns, spikes, stubs, bumps, or head accessories. Keep his exact face, complexion, hair color, expression, head angle, clothes and pose. Jesus, the girl, their hands, the road, scenery, lighting, and frame remain exactly as supplied. Edit only the two tiny horn areas. Match the original brushwork and full 16:9 composition, with no text.
+```
+
+### Image 10
+
+```text
+Tiny localized image edit to the supplied 1672 × 941 storybook illustration. Remove both small pointed horns from the head of the fleeing man in the burgundy cloak in the far-left background. Completely erase the horns from tips to roots. Continue his existing dark waves naturally over the two former bases and continue the matching blue forest background behind where the tips had been. Keep his natural rounded hair silhouette and the same hairline. No horns, spikes, stubs, bumps, or head accessories. Keep his exact face, complexion, hair color, expression, head angle, clothes and pose. Jesus, the girl, their hands, the road, scenery, lighting, and frame remain exactly as supplied. Edit only the two tiny horn areas. Match the original brushwork and full 16:9 composition, with no text.
+```
